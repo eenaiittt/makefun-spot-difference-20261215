@@ -1,0 +1,1 @@
+{"description":"Twin Panels — 60 procedurally generated spot-the-difference scenes across 12 themes","keywords":["spot-the-difference","puzzle","game"],"name":"twin-panels","private":true,"scripts":{"start":"node serve.ts","test":"node tests/engine.test.mjs"},"type":"module","version":"1.0.0"}
